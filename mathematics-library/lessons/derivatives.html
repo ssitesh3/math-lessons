@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Derivatives | The Mathematics Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script defer src="../js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">∑</span>
+      <span><strong>The Mathematics Library</strong><small>A structured journey through mathematics</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Contents</span></button>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a><a class="active" href="../index.html#curriculum">Curriculum</a><a href="../index.html#about">About</a>
+    </nav>
+  </header>
+  <div class="page-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+      <div class="sidebar-heading">Library index</div>
+      <div class="nav-group">
+        <div class="nav-group-title">Foundations</div>
+        <a class="nav-link" href="../index.html#algebra">Algebra</a>
+        <a class="nav-link" href="../index.html#geometry">Geometry</a>
+        <a class="nav-link" href="../index.html#trigonometry">Trigonometry</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">Advanced mathematics</div>
+        <a class="nav-link" href="../index.html#precalculus">Precalculus</a>
+        <details class="course-nav" open>
+          <summary>Calculus I</summary>
+          <a class="nav-link nested" href="#limits">Limits and continuity</a>
+          <a class="nav-link nested current" href="#top">Derivatives</a>
+          <a class="nav-link nested" href="#applications">Applications of derivatives</a>
+          <a class="nav-link nested" href="#integration">Integration</a>
+        </details>
+        <a class="nav-link" href="../index.html#calculus-ii">Calculus II</a>
+        <a class="nav-link" href="../index.html#calculus-iii">Calculus III</a>
+        <a class="nav-link" href="../index.html#differential-equations">Differential equations</a>
+        <a class="nav-link" href="../index.html#linear-algebra">Linear algebra</a>
+      </div>
+    </aside>
+
+    <main class="main-content lesson-content" id="top">
+      <div class="breadcrumb"><a href="../index.html">Library</a><span>/</span><a href="../index.html#curriculum">Calculus I</a><span>/</span>Chapter 3</div>
+      <div class="eyebrow">CALCULUS I · CHAPTER 3</div>
+      <h1>Derivatives</h1>
+      <p class="lead">An introduction to differential calculus and the mathematics of change.</p>
+      <div class="chapter-meta"><span>Chapter 3</span><span>Foundational concepts</span></div>
+      <hr class="chapter-rule">
+
+      <section id="introduction" class="lesson-section">
+        <h2>3.1 Introduction</h2>
+        <p>Calculus provides a mathematical language for describing change. The derivative, one of its central ideas, measures how a function changes as its input changes.</p>
+        <p>For a function describing the position of an object over time, its derivative describes the object's instantaneous velocity. More generally, derivatives allow us to study rates of change, slopes of curves, and the behavior of functions.</p>
+      </section>
+
+      <section id="definition" class="lesson-section">
+        <h2>3.2 Definition of the derivative</h2>
+        <p>Consider a function \(f\) and a point \(x\) in its domain. We compare the function's values at \(x\) and at a nearby point \(x+h\). The difference quotient gives the average rate of change over this interval.</p>
+        <div class="math-block">
+          <div class="block-label">Definition 3.1 · Difference quotient</div>
+          \[\frac{f(x+h)-f(x)}{h}\\]
+        </div>
+        <p>To obtain the instantaneous rate of change, we let the interval become arbitrarily small. If the following limit exists, it is called the derivative of \(f\) at \(x\).</p>
+        <div class="math-block definition">
+          <div class="block-label">Definition 3.2 · Derivative</div>
+          \[f'(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}\\]
+        </div>
+        <p>The notation \(f'(x)\) is read as “f prime of x.” Other common notations include \(\frac{dy}{dx}\) and \(D_x f(x)\).</p>
+      </section>
+
+      <section id="example" class="lesson-section">
+        <h2>3.3 A first example</h2>
+        <div class="example-heading">Example 3.1</div>
+        <p>Use the definition of the derivative to find the derivative of \(f(x)=x^2\).</p>
+        <div class="solution">
+          <div class="block-label">Solution</div>
+          <p>Begin with the definition:</p>
+          \[f'(x)=\lim_{h\to0}\frac{(x+h)^2-x^2}{h}\\]
+          <p>Expand the numerator and simplify:</p>
+          \[=\lim_{h\to0}\frac{x^2+2xh+h^2-x^2}{h}\\]
+          \[=\lim_{h\to0}(2x+h)\\]
+          <p>Taking the limit gives</p>
+          \[\boxed{f'(x)=2x.}\\]
+        </div>
+      </section>
+
+      <section id="interpretation" class="lesson-section">
+        <h2>3.4 Geometric interpretation</h2>
+        <p>Geometrically, the derivative at a point is the slope of the tangent line to the graph at that point. The secant line through two points approaches the tangent line as the points move closer together.</p>
+        <div class="figure-placeholder" role="img" aria-label="Placeholder for a graph showing a curve, a secant line, and a tangent line">
+          <div class="figure-curve">y = f(x)</div>
+          <div class="figure-caption">Figure 3.1. Secant lines approach the tangent line as the interval shrinks.</div>
+        </div>
+      </section>
+
+      <section id="exercises" class="lesson-section exercises">
+        <h2>3.5 Exercises</h2>
+        <p>Use the definition of the derivative to solve the following problems.</p>
+        <ol>
+          <li>Find the derivative of \(f(x)=3x+2\).</li>
+          <li>Find the derivative of \(f(x)=x^2+4x\).</li>
+          <li>Explain, in your own words, what the derivative represents geometrically.</li>
+        </ol>
+      </section>
+      <nav class="lesson-pagination" aria-label="Chapter navigation">
+        <a href="../index.html#curriculum"><span>← Previous</span><strong>Curriculum</strong></a>
+        <a href="#top"><span>Back to</span><strong>Top of chapter ↑</strong></a>
+      </nav>
+      <footer class="site-footer">The Mathematics Library <span>Independent educational project</span></footer>
+    </main>
+  </div>
+</body>
+</html>

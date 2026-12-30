@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A structured, independent library of mathematics lessons, examples, and exercises.">
+  <title>The Mathematics Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="The Mathematics Library home">
+      <span class="brand-mark">∑</span>
+      <span><strong>The Mathematics Library</strong><small>A structured journey through mathematics</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Contents</span></button>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <div class="page-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+      <div class="sidebar-heading">Library index</div>
+      <div class="nav-group">
+        <div class="nav-group-title">Foundations</div>
+        <a class="nav-link" href="#algebra">Algebra</a>
+        <a class="nav-link" href="#geometry">Geometry</a>
+        <a class="nav-link" href="#trigonometry">Trigonometry</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">Advanced mathematics</div>
+        <a class="nav-link" href="#precalculus">Precalculus</a>
+        <details class="course-nav" open>
+          <summary>Calculus I</summary>
+          <a class="nav-link nested" href="lessons/derivatives.html">Limits and continuity</a>
+          <a class="nav-link nested" href="lessons/derivatives.html">Derivatives</a>
+          <a class="nav-link nested" href="lessons/derivatives.html">Applications of derivatives</a>
+          <a class="nav-link nested" href="lessons/derivatives.html">Integration</a>
+        </details>
+        <a class="nav-link" href="#calculus-ii">Calculus II</a>
+        <a class="nav-link" href="#calculus-iii">Calculus III</a>
+        <a class="nav-link" href="#differential-equations">Differential equations</a>
+        <a class="nav-link" href="#linear-algebra">Linear algebra</a>
+      </div>
+      <div class="sidebar-note">
+        <span class="note-symbol">✦</span>
+        <p>Mathematics is learned one idea at a time.</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="eyebrow">WELCOME TO THE LIBRARY</div>
+      <h1>Explore the language<br class="desktop-break"> of mathematics.</h1>
+      <p class="lead">A guided collection of mathematical ideas, from foundational algebra to advanced calculus and differential equations.</p>
+      <div class="intro-rule"></div>
+
+      <section id="curriculum">
+        <div class="section-kicker">THE COLLECTION</div>
+        <h2>Mathematics curriculum</h2>
+        <p class="section-intro">Follow a structured path through the subjects, or open a topic and study at your own pace.</p>
+
+        <div class="course-list">
+          <a class="course-card" id="algebra" href="#algebra">
+            <span class="course-number">01</span>
+            <span class="course-copy"><strong>Algebra</strong><small>Equations, expressions, functions, and mathematical reasoning.</small></span>
+            <span class="course-arrow">→</span>
+          </a>
+          <a class="course-card" id="geometry" href="#geometry">
+            <span class="course-number">02</span>
+            <span class="course-copy"><strong>Geometry</strong><small>Shapes, measurement, spatial relationships, and proof.</small></span>
+            <span class="course-arrow">→</span>
+          </a>
+          <a class="course-card" id="trigonometry" href="#trigonometry">
+            <span class="course-number">03</span>
+            <span class="course-copy"><strong>Trigonometry</strong><small>Angles, triangles, periodic functions, and identities.</small></span>
+            <span class="course-arrow">→</span>
+          </a>
+          <a class="course-card" id="precalculus" href="#precalculus">
+            <span class="course-number">04</span>
+            <span class="course-copy"><strong>Precalculus</strong><small>Functions and concepts that prepare you for calculus.</small></span>
+            <span class="course-arrow">→</span>
+          </a>
+          <a class="course-card featured" href="lessons/derivatives.html">
+            <span class="course-number">05</span>
+            <span class="course-copy"><strong>Calculus I</strong><small>Limits, continuity, derivatives, and integration.</small><em>Open sample lesson: Derivatives</em></span>
+            <span class="course-arrow">→</span>
+          </a>
+          <a class="course-card" id="calculus-ii" href="#calculus-ii">
+            <span class="course-number">06</span>
+            <span class="course-copy"><strong>Calculus II</strong><small>Integration techniques, sequences, and infinite series.</small></span>
+            <span class="course-arrow">→</span>
+          </a>
+          <a class="course-card" id="calculus-iii" href="#calculus-iii">
+            <span class="course-number">07</span>
+            <span class="course-copy"><strong>Calculus III</strong><small>Vectors, multivariable functions, and multiple integrals.</small></span>
+            <span class="course-arrow">→</span>
+          </a>
+          <a class="course-card" id="differential-equations" href="#differential-equations">
+            <span class="course-number">08</span>
+            <span class="course-copy"><strong>Differential Equations</strong><small>Modeling change through ordinary differential equations.</small></span>
+            <span class="course-arrow">→</span>
+          </a>
+          <a class="course-card" id="linear-algebra" href="#linear-algebra">
+            <span class="course-number">09</span>
+            <span class="course-copy"><strong>Linear Algebra</strong><small>Vectors, matrices, transformations, and vector spaces.</small></span>
+            <span class="course-arrow">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="quote-panel" id="about">
+        <div class="quote-mark">“</div>
+        <blockquote>The essence of mathematics is not to make simple things complicated, but to make complicated things simple.</blockquote>
+        <p>— S. Gudder</p>
+      </section>
+      <footer class="site-footer">The Mathematics Library <span>Independent educational project</span></footer>
+    </main>
+  </div>
+</body>
+</html>
