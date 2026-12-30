@@ -17,12 +17,12 @@ MathJax and Google Fonts are loaded from CDNs, so those features require an inte
 
 ## Publish with GitHub Pages
 
-1. Create a GitHub repository (for example, `mathematics-library`).
-2. Upload the contents of this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then save.
-6. Wait for GitHub Pages to publish the site.
+The repository publishes this directory through GitHub Pages:
+
+1. Open **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select `main` and `/docs`, then save.
+4. Wait for GitHub Pages to publish the site.
 
 ## Adding lessons
 
